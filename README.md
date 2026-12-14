@@ -1,5 +1,7 @@
 ## 1. Project overview
 
+Quy tắc làm việc cho thành viên và AI: [agents/AGENTS.md](agents/AGENTS.md).
+
 ## 2. Problem statement
 
 ## 3. Main features
