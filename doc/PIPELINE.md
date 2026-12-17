@@ -100,7 +100,13 @@ Kiểm tra đầu vào → Cùng hàm làm sạch
 Vectorizer đã fit → Mô hình đã fit → Nhãn và diễn giải
 ```
 
-Dùng [notebook hiện có](../classifying_spam_email.ipynb) làm điểm chạy và trình bày chính. Các module ở phần sau là khối trách nhiệm, chưa bắt buộc tương ứng với file Python hoặc thư mục src.
+Dùng [notebook hiện có](../classifying_spam_email.ipynb) làm điểm chạy và trình bày: giữ EDA, biểu đồ, lời giải thích và lệnh gọi hàm. Logic xử lý dùng lại được đặt trong src để nhóm làm việc trên từng phần.
+
+- [src/data.py](../src/data.py) hiện có đọc CSV và xóa dòng trùng nguyên bản; TV2–TV3 sẽ bổ sung kiểm tra chất lượng và làm sạch. Xóa dòng trùng hiện tại chưa thay thế quy trình xử lý trùng sau chuẩn hóa và nhãn mâu thuẫn trong kế hoạch.
+- src/model.py dự kiến chứa chia tập, TF-IDF, huấn luyện và dự đoán; TV4–TV5 phối hợp TV7. File này chưa được triển khai.
+- src/evaluation.py dự kiến chứa metric và confusion matrix, do TV6 phụ trách. File này chưa được triển khai.
+
+Không tạo một file cho từng thành viên. Thống nhất input/output giữa các hàm trước khi triển khai; không chạy đọc dữ liệu hoặc huấn luyện ngay khi import module.
 
 Các kết quả validation/test phải được ghi riêng: accuracy, precision, recall, F1 cho spam (`pos_label=1`) và confusion matrix theo nhãn `[0, 1]`. Nếu không có dự đoán spam, dùng `zero_division=0` khi tính precision/F1 và giải thích trường hợp này.
 
@@ -123,7 +129,7 @@ Dự đoán mới nhận một chuỗi, trả nhãn 0/1 và diễn giải không
 - Mỗi người viết phần báo cáo tương ứng, hiểu và giải thích được code mình phụ trách. TV7 ghép bài, không viết thay toàn bộ báo cáo.
 - Một thành viên khác chạy lại độc lập theo README; mỗi người phối hợp kiểm tra phần liền trước hoặc liền sau mình.
 - Làm trên nhánh riêng, commit theo công việc với mô tả cụ thể. Bàn giao nêu phần thay đổi, input/output, cách kiểm tra và kết quả thực tế.
-- Chỉ ghép lần lượt các phần notebook đã hoàn thành theo thứ tự pipeline; không ghi đè toàn bộ notebook của nhau. Đọc diff, xử lý conflict trước khi tích hợp.
+- Làm logic trong module src phụ trách, notebook chỉ gọi hàm và trình bày. Chỉ ghép lần lượt các phần notebook đã hoàn thành theo thứ tự pipeline; không ghi đè toàn bộ notebook của nhau. Đọc diff, xử lý conflict trước khi tích hợp.
 - TV1–TV2 bắt đầu với dữ liệu thật; TV3 phối hợp xử lý nội dung. Các thành viên sau có thể chuẩn bị hàm, kiểm tra nhỏ và khung báo cáo song song, nhưng chỉ ghi kết quả cuối khi chạy trên dữ liệu thật đã tích hợp.
 - Khi yêu cầu thay đổi, cập nhật thống nhất tài liệu và đầu ra bàn giao; không tự mở rộng phạm vi.
 
@@ -168,4 +174,4 @@ Phân tích false positive/false negative của test cuối dùng để nêu gi�
 | Nguồn/giấy phép chưa được xác minh | Ghi đúng nguồn do thành viên cung cấp và trạng thái chưa đối chiếu |
 | Không chạy được kiểm chứng | Ghi nguyên nhân và phần chưa kiểm tra; không tuyên bố kết quả thành công |
 
-Tài liệu này chỉ chốt thiết kế và phân công; lịch đề xuất được quản lý trong [timeline](TIMELINE.md). Chưa viết code ML, chạy mô hình hoặc xác minh nguồn/giấy phép trong lần lập tài liệu này.
+Tài liệu chốt thiết kế và phân công; lịch đề xuất được quản lý trong [timeline](TIMELINE.md). Đã chuyển đọc CSV và xóa dòng trùng hiện có sang src; các bước ML còn là kế hoạch. Chưa huấn luyện mô hình hoặc xác minh nguồn/giấy phép trong lần chuyển này.

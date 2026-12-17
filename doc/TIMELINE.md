@@ -35,7 +35,7 @@ Mốc chưa đạt phải ghi rõ phần còn thiếu; không đánh dấu hoàn
 - TV4 chuẩn bị phần chia tập và TF-IDF từ đầu tuần; TV5 chuẩn bị luồng huấn luyện, TV6 chuẩn bị cách tính metric và bảng báo cáo.
 - TV7 chuẩn bị hướng dẫn chạy, khung dự đoán mới và cách tích hợp từ đầu; mỗi người viết phần báo cáo của mình trong khi làm.
 - Các phần chuẩn bị có thể làm song song, nhưng kết quả cuối chỉ được ghi sau khi chạy trên dữ liệu thật đã tích hợp.
-- Ghép notebook lần lượt theo pipeline, kiểm tra ngay sau mỗi phần. Bàn giao bằng nhánh/commit rõ nội dung và ghi ngắn kết quả kiểm tra.
+- Viết logic dùng lại trong src theo phân công của pipeline, notebook gọi hàm và trình bày. Ghép notebook lần lượt, kiểm tra ngay sau mỗi phần; bàn giao bằng nhánh/commit rõ nội dung và ghi ngắn kết quả kiểm tra.
 - Một thành viên khác chạy lại notebook theo README trước CP4, không chỉ dựa vào máy của người tích hợp.
 - Nếu có nguy cơ trễ, báo ngay khi biết để người liền sau hỗ trợ; không chờ đến checkpoint.
 
