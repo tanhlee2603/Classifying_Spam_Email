@@ -1,0 +1,11 @@
+# Classifying Spam Email
+
+## 1. INTRODUCTION
+
+## 2. PURPOSE
+
+## 3. INPUT-OUTPUT
+
+## 4. SUCESS CRITERIAL
+
+## 5. PERFORMANCE STEP
