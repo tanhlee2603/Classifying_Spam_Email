@@ -8,9 +8,9 @@ Quy tắc làm việc cho thành viên và AI: [agents/AGENTS.md](agents/AGENTS.
 
 ## 4. System architecture
 
-Xem [thiết kế pipeline nhóm 7 người](doc/PIPELINE.md): mục tiêu, input/output, features, constraints, architecture, modules, milestones và risks. Baseline TF-IDF + Naive Bayes, chia train/validation/test theo tỷ lệ 70/15/15; chưa triển khai code ML theo thiết kế này.
+Xem [pipeline nhóm 7 người](doc/PIPELINE.md): collect → kiểm tra đầu vào → split 70/15/15 → EDA trên train → preprocessing/TF-IDF → so sánh Naive Bayes, Logistic Regression và SVM bằng validation → test cuối. TV1 phụ trách collect đến EDA sau split; TV4 phụ trách preprocessing và đặc trưng.
 
-Lịch làm việc và các mốc bàn giao: [timeline nhóm](doc/TIMELINE.md).
+Hạn collect: **hết thứ Năm 24/12/2026**, bắt đầu từ 22/12; lịch các bước sau chưa chốt. Xem [timeline nhóm](doc/TIMELINE.md).
 
 ## 5. Folder structure
 
