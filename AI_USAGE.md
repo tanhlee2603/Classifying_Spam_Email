@@ -8,7 +8,7 @@ Hỗ trợ xây dựng quy tắc, pipeline và tài liệu dự án.
 
 ## 3. Student contributions
 
-Cung cấp nguồn dữ liệu, xác định phạm vi, nhóm 7 người và tỷ lệ chia 70/15/15.
+Cung cấp nguồn dữ liệu, chốt phân công, split trước EDA và hạn collect hết 24/12/2026.
 
 ## 4. Important AI-generated components
 
@@ -16,7 +16,7 @@ Cung cấp nguồn dữ liệu, xác định phạm vi, nhóm 7 người và t�
 
 ## 5. Prompts purpose
 
-Yêu cầu chi tiết pipeline, kiến trúc, phân công, mốc hoàn thành và rủi ro; chưa viết code.
+Cập nhật pipeline theo note, TV1 làm collect đến EDA sau split; điều chỉnh timeline collect 22–24/12.
 
 ## 6. Student modifications
 
