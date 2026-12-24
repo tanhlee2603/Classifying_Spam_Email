@@ -11,7 +11,7 @@
 | Dataset | Spam Mails Dataset |
 | Tác giả trên Kaggle | venky73 |
 | URL | https://www.kaggle.com/datasets/venky73/spam-mails-dataset |
-| License | CC0: Public Domain, theo thông tin trên trang Kaggle do thành viên tải dữ liệu kiểm tra và xác nhận |
+| License | CC0: Public Domain |
 | File gốc trong repo | [`spam_ham_dataset.csv`](spam_ham_dataset.csv) |
 | SHA-256 | `65386c0361eb99c0be3835d6488cbb9dda2ae0575eb37d2ab543c52a2c7619cb` |
 
