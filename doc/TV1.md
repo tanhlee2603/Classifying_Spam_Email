@@ -4,6 +4,17 @@
 
 Đã thêm CSV gốc của nguồn Kaggle vào thư mục `dataset/`. `dataset/emails.csv` hiện có được giữ nguyên. Chưa tạo các tập train/validation/test, chưa làm sạch nội dung email và chưa huấn luyện mô hình.
 
+## Nguồn hiện có (`emails.csv`)
+
+| Trường | Thông tin |
+| --- | --- |
+| Dataset | Spam email Dataset |
+| Tác giả trên Kaggle | jackksoncsie |
+| URL | https://www.kaggle.com/datasets/jackksoncsie/spam-email-dataset/data |
+| License | GNU Lesser General Public License 3.0|
+| File gốc trong repo | `dataset/emails.csv` |
+| SHA-256 | `a5d0d75d15d370ef2dd3229b30204b18deab6d3fd249206e89a2c58f901bcc77` |
+
 ## Nguồn mới
 
 | Trường | Thông tin |
