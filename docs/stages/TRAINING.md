@@ -1,10 +1,12 @@
 # Theo dõi huấn luyện và thời gian dự đoán
 
-Áp dụng chung cho Naive Bayes, Logistic Regression và SVM tuyến tính from scratch theo [pipeline](../PIPELINE.md). Module [src/training.py](../../src/training.py) chỉ ghi thí nghiệm, tính metric và đo thời gian; không chứa thuật toán mô hình. Chưa có kết quả train dữ liệu thật.
+Áp dụng chung cho Naive Bayes, Logistic Regression và SVM tuyến tính from scratch theo [pipeline](../PIPELINE.md). Module [src/training.py](../../src/training.py) chỉ ghi thí nghiệm, tính metric và đo thời gian; không chứa thuật toán mô hình. [LR](../algorithm/LOGISTIC_REGRESSION.md) và [SVM](../algorithm/SVM.md) đã nối callback/history trong notebook; NB chờ triển khai.
 
 ## 1. Tổ chức đầu ra
 
-Mỗi lần thử tạo một thư mục riêng trong `reports/training/`, tên gồm thời gian UTC và tên mô hình, không ghi đè lần trước.
+Mỗi lần thử tạo một thư mục riêng trong `reports/history/`, tên gồm thời gian UTC và tên mô hình, không ghi đè lần trước.
+
+Chỉ dùng kết quả `completed` để so sánh. Lần chạy dừng giữa chừng giữ history và được đánh dấu `interrupted`; không coi đó là một lịch thực nghiệm hoàn tất hoặc dùng thay kết quả đã kiểm chứng.
 
 | File | Nội dung |
 | --- | --- |
@@ -20,7 +22,7 @@ Chỉ lưu số liệu tổng hợp, không lưu text email hoặc toàn bộ ma
 
 ## 2. Cách gọi từ notebook tổng
 
-Ví dụ tích hợp sau khi TV2/TV3/TV5 đã viết model. Các biến `model`, `model_name`, `model_parameters` do người phụ trách khởi tạo; không chạy đoạn này khi chưa có model.
+Ví dụ giao diện chung khi đã có model. LR trong notebook gọi runner riêng để so sánh đặc trưng/tuning và lưu cùng cấu trúc này. Các biến `model`, `model_name`, `model_parameters` dưới đây do người phụ trách khởi tạo; không chạy đoạn mẫu khi chưa tạo model.
 
 ```python
 import time
@@ -95,4 +97,4 @@ run.summary["prediction_timing"]["end_to_end"] = timing
 
 Notebook đọc `history.csv` để vẽ train loss theo epoch; thêm validation F1 trên biểu đồ riêng nếu có. Khi chốt một lần thử, ghi `run_id` (tên thư mục), cấu hình và metric từ `summary.json` vào bảng so sánh của nhóm; không chỉ chọn kết quả từ output notebook cũ.
 
-Không log từng phép cập nhật weights, không thêm TensorBoard/MLflow cho phạm vi hiện tại. Không log/test trên tập test trong giai đoạn train/tuning. Phần đánh giá test cuối được ghi riêng sau khi chốt phương án. Chỉ đưa các thí nghiệm cần bàn giao vào Git; chưa tạo số liệu mẫu trong `reports/training/` để tránh nhầm với kết quả thật.
+Không log từng phép cập nhật weights, không thêm TensorBoard/MLflow cho phạm vi hiện tại. Không log/test trên tập test trong giai đoạn train/tuning. Phần đánh giá test cuối được ghi riêng sau khi chốt phương án. Chỉ đưa các thí nghiệm cần bàn giao vào Git; chưa tạo số liệu mẫu trong `reports/history/` để tránh nhầm với kết quả thật.

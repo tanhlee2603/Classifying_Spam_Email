@@ -1,0 +1,45 @@
+{
+  "model": "linear_svm",
+  "status": "completed",
+  "gradient_check_relative_error": 7.288146627272901e-09,
+  "loss_definition": "||w||^2/(2*C*n) + mean hinge; bias khong regularize",
+  "train_time_s": 31.623691299988423,
+  "validation": {
+    "samples": 1556,
+    "accuracy": 0.993573264781491,
+    "precision_spam": 0.9813953488372092,
+    "recall_spam": 0.9952830188679245,
+    "f1_spam": 0.9882903981264637,
+    "label_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        1124,
+        8
+      ],
+      [
+        2,
+        422
+      ]
+    ]
+  },
+  "prediction_timing": {
+    "model_only": {
+      "batch_size": 1556,
+      "repeats": 5,
+      "warmup_calls": 1,
+      "median_batch_s": 0.0006778999813832343,
+      "amortized_per_email_ms": 0.00043566836849822255
+    },
+    "end_to_end": {
+      "batch_size": 1556,
+      "repeats": 5,
+      "warmup_calls": 1,
+      "median_batch_s": 1.9256209000013769,
+      "amortized_per_email_ms": 1.237545565553584
+    }
+  },
+  "total_time_s": 46.94972449995112
+}

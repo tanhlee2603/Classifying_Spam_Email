@@ -4,7 +4,7 @@ Codex.
 
 ## 2. Main purposes
 
-Hỗ trợ tài liệu, chuẩn bị dữ liệu, EDA, tích hợp notebook và theo dõi huấn luyện.
+Hỗ trợ dữ liệu/EDA, notebook, Logistic Regression from scratch và tích hợp SVM từ main.
 
 ## 3. Student contributions
 
@@ -12,11 +12,11 @@ Cung cấp nguồn dữ liệu, chốt phân công, split trước EDA và hạn
 
 ## 4. Important AI-generated components
 
-[Quy tắc](agents/AGENTS.md), tài liệu nhóm, module data/split/EDA và [báo cáo EDA](docs/stages/EDA.md).
+[Quy tắc](agents/AGENTS.md), module dữ liệu/EDA/training và Logistic Regression from scratch cùng thực nghiệm trong notebook.
 
 ## 5. Prompts purpose
 
-Chuẩn hóa pipeline from scratch, tổ chức tài liệu và chuẩn bị lưu history, metric, thời gian, log dùng chung.
+Triển khai LR, ghép SVM vào notebook, thống nhất history và đối chiếu validation; chưa làm LaTeX.
 
 ## 6. Student modifications
 
@@ -24,4 +24,4 @@ Rà soát nội dung, chỉnh phần mô tả AI hỗ trợ và yêu cầu đi�
 
 ## 7. Validation method
 
-22 test đạt, gồm history/log lỗi/đo thời gian; notebook đã chạy từ kernel sạch, không trùng chéo và giữ nguyên CSV gốc; chưa train model.
+33 test đạt; kiểm chứng SVM và bảng so sánh trong kernel sạch, xác nhận lại artifact LR và checksum dữ liệu; chưa đánh giá test.
