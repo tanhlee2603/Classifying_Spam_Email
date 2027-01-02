@@ -58,7 +58,7 @@ Không biến dự đoán của model thành nhãn thật để bổ sung dữ l
 
 - Xử lý trực tiếp TF-IDF dạng thưa; không chuyển toàn bộ ma trận email sang dense. Cố định seed nếu có khởi tạo ngẫu nhiên hoặc xáo trộn dữ liệu.
 - Trước khi chạy dữ liệu thật, kiểm tra trên bộ dữ liệu nhỏ: nhãn/shape dự đoán đúng, tham số và score hữu hạn; đối chiếu NB với tính tay, gradient LR/SVM bằng sai phân hữu hạn tại điểm khả vi. Với LR/SVM, lưu loss theo epoch để kiểm tra quá trình tối ưu.
-- Dùng chung [quy ước theo dõi huấn luyện](stages/TRAINING.md): mỗi lần thử lưu cấu hình, phiên bản dữ liệu/môi trường, history, metric validation, thời gian và log lỗi trong `reports/training/`. Module `src/training.py` hỗ trợ ghi; các mô hình vẫn do từng người tự viết.
+- Dùng chung [quy ước theo dõi huấn luyện](stages/TRAINING.md): mỗi lần thử lưu cấu hình, phiên bản dữ liệu/môi trường, history, metric validation, thời gian và log lỗi trong `reports/history/`. Module `src/training.py` hỗ trợ ghi; các mô hình vẫn do từng người tự viết.
 - Có thể dùng classifier scikit-learn để đối chiếu kết quả kiểm thử, nhưng không tính đó là mô hình from scratch bàn giao. Các kết quả cũ dùng classifier có sẵn phải ghi rõ và chạy lại với bản tự cài đặt.
 
 ## 4. Constraints và chống leakage

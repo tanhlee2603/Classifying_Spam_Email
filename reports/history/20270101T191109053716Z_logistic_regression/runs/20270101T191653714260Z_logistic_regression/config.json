@@ -1,0 +1,110 @@
+{
+  "model": "logistic_regression",
+  "implementation": "from_scratch",
+  "stage": "tuning",
+  "parameters": {
+    "learning_rate": 0.1,
+    "epochs": 200,
+    "batch_size": 128,
+    "l2": 0.0,
+    "random_state": 42
+  },
+  "seed": 42,
+  "features": {
+    "name": "unigram_extra",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": "english",
+    "columns": 58994,
+    "scaler": "MaxAbsScaler (train only)"
+  },
+  "data": {
+    "audit": {
+      "source_sha256": {
+        "emails.csv": "52c5305aa14dccda9735e4b9a821604cc2893914b3d8de5458e451bb4555b0ee",
+        "spam_ham_dataset.csv": "65386c0361eb99c0be3835d6488cbb9dda2ae0575eb37d2ab543c52a2c7619cb"
+      },
+      "seed": 42,
+      "split_method": "test_size=0.30 then 0.50; stratify=spam; old source first",
+      "packages": {
+        "pandas": "2.2.3",
+        "scikit-learn": "1.10.0",
+        "matplotlib": "3.9.2"
+      },
+      "audit": {
+        "sources": [
+          {
+            "source": "emails.csv",
+            "raw_rows": 5728,
+            "valid_rows": 5728,
+            "invalid_text": 0,
+            "invalid_label": 0,
+            "label_mismatch": 0,
+            "ham": 4360,
+            "spam": 1368,
+            "unique_contents": 5505,
+            "duplicate_rows": 223,
+            "conflicting_groups": 0
+          },
+          {
+            "source": "spam_ham_dataset.csv",
+            "raw_rows": 5171,
+            "valid_rows": 5171,
+            "invalid_text": 0,
+            "invalid_label": 0,
+            "label_mismatch": 0,
+            "ham": 3672,
+            "spam": 1499,
+            "unique_contents": 4888,
+            "duplicate_rows": 283,
+            "conflicting_groups": 0
+          }
+        ],
+        "input_rows": 10899,
+        "invalid_rows": 0,
+        "cross_source_shared_contents": 19,
+        "conflicting_groups": 0,
+        "conflict_rows_removed": 0,
+        "duplicate_rows_removed": 525,
+        "prepared_rows": 10374
+      },
+      "splits": [
+        {
+          "split": "train",
+          "rows": 7261,
+          "ham": 5282,
+          "spam": 1979
+        },
+        {
+          "split": "validation",
+          "rows": 1556,
+          "ham": 1132,
+          "spam": 424
+        },
+        {
+          "split": "test",
+          "rows": 1557,
+          "ham": 1132,
+          "spam": 425
+        }
+      ],
+      "split_sha256": {
+        "train": "6fa2e337c165a717ee3dceda7dfc3191bb5dde971c737f6bf3ca857391b3f0ac",
+        "validation": "0968d6aa0e29375c94399728c85c33d02e5d514821c0a13502706fb3850acb56",
+        "test": "72893d511cf4aa4bcac27d048ae982c7bb8a900c1c75591c12372be9db0e23a4"
+      }
+    },
+    "clean_rows": {
+      "train": 7261,
+      "validation": 1556
+    }
+  },
+  "loss": "mean binary cross-entropy + l2/2 * sum(weights**2); bias not regularized",
+  "source_sha256": {
+    "models/logistic_regression.py": "07e52f4dde335a9ec7ac6ce965d866d16ebdbbbd1d3d1f9abe82b1be5670152f",
+    "features.py": "b92a36d2c0478d50d78878a2c636b243eccc960eeeb58ffd425522a5296407be",
+    "preprocessing.py": "3e9481f88d36fa8f2f310bdeab48e8d0dfb20b2adcdf95e268b43a7a5eaada26"
+  }
+}

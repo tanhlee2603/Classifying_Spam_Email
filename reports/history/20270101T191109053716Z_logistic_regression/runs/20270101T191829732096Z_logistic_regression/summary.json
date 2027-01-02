@@ -1,0 +1,43 @@
+{
+  "model": "logistic_regression",
+  "status": "completed",
+  "train_time_s": 15.52067790000001,
+  "validation": {
+    "samples": 1556,
+    "accuracy": 0.9910025706940874,
+    "precision_spam": 0.9767441860465116,
+    "recall_spam": 0.9905660377358491,
+    "f1_spam": 0.9836065573770492,
+    "label_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        1122,
+        10
+      ],
+      [
+        4,
+        420
+      ]
+    ]
+  },
+  "prediction_timing": {
+    "model_only": {
+      "batch_size": 1556,
+      "repeats": 5,
+      "warmup_calls": 1,
+      "median_batch_s": 0.0002804999821819365,
+      "amortized_per_email_ms": 0.00018026991142797976
+    },
+    "end_to_end": {
+      "batch_size": 1556,
+      "repeats": 5,
+      "warmup_calls": 1,
+      "median_batch_s": 0.47975629998836666,
+      "amortized_per_email_ms": 0.3083266709436804
+    }
+  },
+  "total_time_s": 18.840473400021438
+}

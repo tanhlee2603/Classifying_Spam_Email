@@ -1,0 +1,25 @@
+{
+  "selected": {
+    "order": 10,
+    "run_id": "20270101T191829732096Z_logistic_regression",
+    "stage": "tuning",
+    "feature": "unigram_extra",
+    "columns": 58994,
+    "learning_rate": 1.0,
+    "epochs": 200,
+    "batch_size": 128,
+    "l2": 0.0,
+    "random_state": 42,
+    "accuracy": 0.9910025706940874,
+    "precision_spam": 0.9767441860465116,
+    "recall_spam": 0.9905660377358491,
+    "f1_spam": 0.9836065573770492,
+    "train_time_s": 15.52067790000001,
+    "model_batch_s": 0.0002804999821819365,
+    "end_to_end_batch_s": 0.47975629998836666
+  },
+  "feature_selection_run_id": "20270101T191624858094Z_logistic_regression",
+  "policy": "validation F1, precision, fewer columns, fewer epochs, original trial order",
+  "threshold": 0.5,
+  "test_evaluated": false
+}

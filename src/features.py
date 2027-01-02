@@ -9,8 +9,9 @@ def build_features(splits, ngram_range=(1, 1)):
     """Trả về (vectorizer, {tên tập: ma trận thưa})."""
     vectorizer = TfidfVectorizer(stop_words="english", ngram_range=ngram_range)
     matrices = {"train": vectorizer.fit_transform(splits["train"]["clean_text"])}
-    for name in ("validation", "test"):
-        matrices[name] = vectorizer.transform(splits[name]["clean_text"])
+    for name, data in splits.items():
+        if name != "train":
+            matrices[name] = vectorizer.transform(data["clean_text"])
     return vectorizer, matrices
 
 
