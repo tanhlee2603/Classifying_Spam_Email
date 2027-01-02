@@ -1,0 +1,25 @@
+{
+  "model": "naive_bayes",
+  "implementation": "from_scratch",
+  "stage": "baseline",
+  "seed": 42,
+  "parameters": {
+    "alpha": 1.0
+  },
+  "features": {
+    "name": "unigram",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "stop_words": "english",
+    "columns": 58990
+  },
+  "data": {
+    "clean_rows": {
+      "train": 7261,
+      "validation": 1556
+    }
+  },
+  "source_sha256": "80c6bcdfbba0049181036290b61550c2edf933210e48ede6af392a5117af2bbc"
+}

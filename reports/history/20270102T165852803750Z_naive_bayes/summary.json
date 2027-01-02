@@ -1,0 +1,36 @@
+{
+  "model": "naive_bayes",
+  "status": "completed",
+  "train_time_s": 0.006959000020287931,
+  "prediction_timing": {
+    "model_only": {
+      "batch_size": 1556,
+      "repeats": 5,
+      "warmup_calls": 1,
+      "median_batch_s": 0.0009873000090010464,
+      "amortized_per_email_ms": 0.0006345115739081275
+    }
+  },
+  "validation": {
+    "samples": 1556,
+    "accuracy": 0.9858611825192802,
+    "precision_spam": 0.9878640776699029,
+    "recall_spam": 0.9599056603773585,
+    "f1_spam": 0.9736842105263158,
+    "label_order": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        1127,
+        5
+      ],
+      [
+        17,
+        407
+      ]
+    ]
+  },
+  "total_time_s": 0.01765170000726357
+}

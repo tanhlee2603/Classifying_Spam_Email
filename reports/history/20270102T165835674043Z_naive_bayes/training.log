@@ -1,0 +1,8 @@
+2027-01-02 23:58:35,805 INFO Run started
+2027-01-02 23:58:35,825 INFO Validation recorded; f1_spam=0.77456647
+2027-01-02 23:58:35,826 ERROR Run failed
+Traceback (most recent call last):
+  File "<stdin>", line 45, in run_nb
+  File "C:\Users\Dell\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 385, in relative_to
+    raise ValueError(f"{str(self)!r} is not in the subpath of {str(other)!r}")
+ValueError: 'D:\\Desktop\\New folder\\Classifying_Spam_Email\\reports\\history\\20270102T165835674043Z_naive_bayes' is not in the subpath of '.'
