@@ -13,6 +13,11 @@ def sample():
 
 
 class FeatureTests(unittest.TestCase):
+    def test_train_validation_only_is_supported(self):
+        splits = {name: frame for name, frame in sample().items() if name != "test"}
+        _, _, matrices = build_engineered_features(splits)
+        self.assertEqual(set(matrices), {"train", "validation"})
+
     def test_fit_on_train_only(self):
         vectorizer, matrices = build_features(sample())
         self.assertNotIn("lottery", vectorizer.vocabulary_)

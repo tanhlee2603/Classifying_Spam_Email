@@ -24,7 +24,7 @@ class TrainingRun:
             raise ValueError("Unknown model name")
         self.config_json = json.dumps(config, ensure_ascii=False, indent=2, allow_nan=False)
         if output_root is None:
-            output_root = Path(__file__).resolve().parent.parent / "reports" / "training"
+            output_root = Path(__file__).resolve().parent.parent / "reports" / "history"
         stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
         self.directory = Path(output_root) / f"{stamp}_{config['model']}"
         self.summary = {"model": config["model"], "status": "running"}
